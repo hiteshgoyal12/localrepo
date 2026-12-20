@@ -1,9 +1,5 @@
 # this is my local repo
-<<<<<<< HEAD
 # this is feature1 branch
-# this stores character"
-=======
+# this stores character
 
-
->>>>>>> main
  
